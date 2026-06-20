@@ -8,7 +8,7 @@ A **Profile** is the top-level root of the SecondBrain hierarchy — it holds al
 
 ### Switching Profiles
 
-<img alt="Profile dropdown in the browser header" src="gifs/profile-dropdown.gif" width="600"/>
+<img alt="Profile dropdown in the browser header" src="https://github.com/SecretZauce/SecondBrainDocAssets/blob/main/gifs/profile-dropdown.gif" width="600"/>
 
 The **profile dropdown** in the browser header shows the currently active profile. Click it to switch or create a new one.
 
@@ -34,7 +34,7 @@ Click the ⚙ icon next to the profile dropdown to open the **SecondBrain Core**
 
 ## Multiple Tabs
 
-<img alt="Multiple Tabs Support" src="gifs/multiple-windows.gif" width="600"/>
+<img alt="Multiple Tabs Support" src="https://github.com/SecretZauce/SecondBrainDocAssets/blob/main/gifs/multiple-windows.gif" width="600"/>
 
 Click the **new tab button** in the toolbar to open a new tab on the same layout. Each tab / window tracks its own navigation history, foldout state, and selection independently.
 
@@ -42,7 +42,7 @@ Click the **new tab button** in the toolbar to open a new tab on the same layout
 
 ## Quick Peek
 
-<img alt="Quick Peek triggered by hovering the left or right edge of a row" src="gifs/quick-peek.gif" width="600"/>
+<img alt="Quick Peek triggered by hovering the left or right edge of a row" src="https://github.com/SecretZauce/SecondBrainDocAssets/blob/main/gifs/quick-peek.gif" width="600"/>
 
 Hover over the **left or right side** of a tree row to see a floating preview panel alongside it — without navigating away. Hovering the center of a row does not trigger Quick Peek.
 
@@ -58,7 +58,7 @@ Hover over the **left or right side** of a tree row to see a floating preview pa
 
 ### Tabs and Foldouts mode
 
-<img alt="Quick Peek Tabs and Foldouts mode" src="gifs/quick-peek-tabs-foldouts.gif" width="600"/>
+<img alt="Quick Peek Tabs and Foldouts mode" src="https://github.com/SecretZauce/SecondBrainDocAssets/blob/main/gifs/quick-peek-tabs-foldouts.gif" width="600"/>
 
 The panel header contains a layout toggle (tab icon / foldout icon) to switch between **Tabs** and **Foldouts** mode.
 
@@ -68,7 +68,7 @@ The panel header contains a layout toggle (tab icon / foldout icon) to switch be
 
 **Other behavior:**
 
-<img alt="Quick Peek behavior" src="gifs/quick-peek-behavior.gif" width="600"/>
+<img alt="Quick Peek behavior" src="https://github.com/SecretZauce/SecondBrainDocAssets/blob/main/gifs/quick-peek-behavior.gif" width="600"/>
 
 - Moving the cursor away from both the row and the panel dismisses Quick Peek.
 - Quick Peek is suppressed while a drag is in progress.
@@ -77,20 +77,20 @@ The panel header contains a layout toggle (tab icon / foldout icon) to switch be
 
 **Disabling Quick Peek:**
 
-| Method | Scope |
-|---|---|
-| Turn off **Enable Quick Peek** in [Settings](styling-and-settings.md#settings) | Globally — all Containers |
-| Enable **Disable Quick Peek** in the Container Inspector | Per-Container and all its descendants |
+| Method                                                                            | Scope |
+|-----------------------------------------------------------------------------------|---|
+| Turn off **Enable Quick Peek** in [Settings](Styling-And-Settings#settings) | Globally — all Containers |
+| Enable **Disable Quick Peek** in the Container Inspector                          | Per-Container and all its descendants |
 
 **Layout defaults:**
-- **Preferred Child View** — set in [Settings](styling-and-settings.md#settings) under **New Container Defaults**. The fallback layout (Foldouts or Tabs) when no per-container preference has been saved.
-- **Child View Expand** — set per-container in the [Container Inspector](styling-and-settings.md#container-inspector). Controls whether children start expanded or collapsed inside Quick Peek when no saved per-item foldout state exists.
+- **Preferred Child View** — set in [Settings](Styling-And-Settings#settings) under **New Container Defaults**. The fallback layout (Foldouts or Tabs) when no per-container preference has been saved.
+- **Child View Expand** — set per-container in the [Container Inspector](Styling-And-Settings#container-inspector). Controls whether children start expanded or collapsed inside Quick Peek when no saved per-item foldout state exists.
 
 ---
 
 ## Quick Browse
 
-<img alt="Quick Browse floating popup opened with Alt+W" src="gifs/quick-browse.gif" width="600"/>
+<img alt="Quick Browse floating popup opened with Alt+W" src="https://github.com/SecretZauce/SecondBrainDocAssets/blob/main/gifs/quick-browse.gif" width="600"/>
 
 **Alt+W** *(Win/Linux)* / **Option+W** *(Mac)* opens a floating browser window centered on the Unity editor — from anywhere, any time.
 
@@ -121,7 +121,7 @@ Link a Base to a Unity scene so that the browser opens automatically to that wor
 | Same Base already open | Existing window is reused, not duplicated |
 
 > [!WARNING]
-> If **Enable Scene Linking** is off in [Settings](styling-and-settings.md#settings), auto-open and auto-close do not fire even if a link is set. A warning banner appears in the Base Inspector when this is the case.
+> If **Enable Scene Linking** is off in [Settings](Styling-And-Settings#settings), auto-open and auto-close do not fire even if a link is set. A warning banner appears in the Base Inspector when this is the case.
 
 ---
 
@@ -140,4 +140,4 @@ Action Items are ScriptableObject-based executable actions that live in your hie
 | Place on Ground | Scene / Object Placement | Moves selected GameObjects to the ground surface |
 | Wrap with Empty Parent | Scene / Hierarchy | Wraps selected GameObjects inside a new empty parent |
 
-For how to create custom Action Items, see [Advanced Topics](advanced-topics.md).
+For how to create custom Action Items, see [Advanced Topics](Advanced-Topics).

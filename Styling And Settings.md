@@ -1,7 +1,7 @@
 ## Styling — Emoji and Colors
 
 Styling options are available on Containers and Bases. Right-click a node to access them. When multiple nodes are selected, the style is applied to all of them simultaneously.
-<img alt="Color styles on tree rows" src="pngs/visual-styling.png" width="600"/>
+<img alt="Color styles on tree rows" src="https://github.com/SecretZauce/SecondBrainDocAssets/blob/main/pngs/visual-styling.png" width="600"/>
 
 ### Emoji / Icon
 
@@ -51,7 +51,7 @@ Selecting a Base or Container and opening the Unity **Inspector** shows a dedica
 <img alt="Container Inspector" src="pngs/container-inspector.png" width="600"/>
 
 - Set emoji and color.
-- Set **Preferred Child View** (Foldouts or Tabs) — controls how children appear in [Quick Peek](pro-features.md#quick-peek).
+- Set **Preferred Child View** (Foldouts or Tabs) — controls how children appear in [Quick Peek](Pro-Features#quick-peek).
 - Set **Container Expand** and **Child View Expand** — each uses the same three options:
 
 | Option | Behavior |
@@ -70,7 +70,7 @@ Selecting a Base or Container and opening the Unity **Inspector** shows a dedica
 <img alt="Base Inspector" src="pngs/base-inspector.png" width="600"/>
 
 - Set emoji and color.
-- *(PRO)* Set the **Scene Link** — object picker or **Open Scenes** dropdown. See [PRO: Scene Linking](pro-features.md#scene-linking).
+- *(PRO)* Set the **Scene Link** — object picker or **Open Scenes** dropdown. See [PRO: Scene Linking](Pro-Features#scene-linking).
 
 ---
 
@@ -93,13 +93,6 @@ Open via the **⚙** toolbar button. Settings are grouped into collapsible secti
 | Force naming on create | On | Show inline name field before creating; disable to create with an auto-generated name instantly |
 | Expand all on enter base | Off | When enabled, all containers in a Base expand automatically when you navigate into it. Does not affect foldout state on session reopen or domain reload. |
 | Font Size | 12 | Controls TreeView item font size (9–15 pt). Row height scales with the value. |
-
-**Confirmation Dialogs**
-
-| Setting | Default | Description |
-|---|---|---|
-| Ask before deletion | On | Confirmation dialog before permanently deleting an asset |
-| Ask before remove | On | Confirmation dialog before removing an item from its parent |
 
 **New Container Defaults**
 

@@ -28,7 +28,7 @@ With **PRO**, you can create unlimited Profiles, Bases, and browser windows — 
 
 ### Installer Window
 
-<img alt="SecondBrain Installer Window" src="gifs/installer-window.png" width="600"/>
+<img alt="SecondBrain Installer Window" src="https://github.com/SecretZauce/SecondBrainDocAssets/blob/main/gifs/installer-window.png" width="600"/>
 
 The Installer Window opens automatically after setup. You can also reopen it any time via **Tools → Second Brain → Installer**. It shows:
 
@@ -41,20 +41,20 @@ The Installer Window opens automatically after setup. You can also reopen it any
 
 ## Getting Around
 
-<img alt="Dragging items into SecondBrain from various sources" src="gifs/drag-items.gif" width="600"/>
+<img alt="Dragging items into SecondBrain from various sources" src="https://github.com/SecretZauce/SecondBrainDocAssets/blob/main/gifs/drag-items.gif" width="600"/>
 
 Once the window is open, you can start filling it immediately:
 
 - **Drag anything in** — drop assets from the Project window, GameObjects or scene names from the Hierarchy, or components from the Inspector directly onto a Container or Base. You can even drag while the SecondBrain tab is not focused: hover over the tab in the dock during a drag, wait for the window to appear, then drop at the target position.
 - **Make groups** — You can click the **+** button that appears on the toolbar of the SecondBrainWindow to create a new Container at depth zero. Or press **+** at the right side of the selected row to created a Child Container.
 - **Drag to reorder** — drag any row up or down to reorder it within its parent, or drag it onto a different Container to move it there.
-- **Keyboard shortcuts** — use **↑ / ↓** to navigate rows, **Return** to enter a Base or execute an action, **Ctrl+R** to rename, **Ctrl+Z** to undo. See [Keyboard Shortcuts](shortcuts.md) for the full list.
+- **Keyboard shortcuts** — use **↑ / ↓** to navigate rows, **Return** to enter a Base or execute an action, **Ctrl+R** to rename, **Ctrl+Z** to undo. See [Keyboard Shortcuts](Shortcuts) for the full list.
 
 ---
 
 ## What to Do Next
 
-- Understand the hierarchy → [Data Structure](data-structure.md)
-- Start adding content → [Browsing](browsing.md)
-- Style your nodes → [Styling & Settings](styling-and-settings.md)
-- Explore PRO features → [PRO Features](pro-features.md)
+- Understand the hierarchy → [Data Structure](Data-Structure)
+- Start adding content → [Browsing](Browsing)
+- Style your nodes → [Styling & Settings](Styling-And-Settings)
+- Explore PRO features → [PRO Features](Pro-Features)
